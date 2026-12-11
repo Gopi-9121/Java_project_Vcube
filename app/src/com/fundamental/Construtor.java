@@ -40,7 +40,7 @@ public class Construtor {
 	}
 	
 	void disply() {
-		System.out.println("companyname");
+		System.out.println("companyname" );
 		System.out.println("empname");
 		System.out.println("empsal");
 		
