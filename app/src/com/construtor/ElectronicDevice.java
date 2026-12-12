@@ -1,7 +1,7 @@
 package com.construtor;
 
 //Parent or Super or Base 
-public class Product1 {
+public class ElectronicDevice {
 	String brand;
 	String colour;
 	double price;
@@ -17,10 +17,9 @@ public class Product1 {
 
 }
 
-
 //Child or Sub or Derived 
 
-class Mobile extends Product1 {
+class Mobile extends ElectronicDevice {
 	String brand = "vivo";
 	String colour = "blue";
 	double price = 30000;
